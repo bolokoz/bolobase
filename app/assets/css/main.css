@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: "Space Grotesk", "Avenir Next", sans-serif;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, color-mix(in oklab, var(--ui-primary) 18%, transparent), transparent 38%),
+    radial-gradient(circle at top right, color-mix(in oklab, var(--ui-color-neutral-300) 22%, transparent), transparent 32%),
+    var(--ui-bg);
+}
+
+.dark {
+  --ui-bg: var(--ui-color-neutral-950);
+  --ui-bg-muted: color-mix(in oklab, var(--ui-color-neutral-900) 84%, black);
+  --ui-bg-elevated: color-mix(in oklab, var(--ui-color-neutral-900) 92%, black);
+}
